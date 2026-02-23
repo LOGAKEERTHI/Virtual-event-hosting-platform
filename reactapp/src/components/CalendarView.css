@@ -1,0 +1,39 @@
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.day {
+  background: #f4f7fb;
+  border: 1px solid #dce3ea;
+  border-radius: 10px;
+  min-height: 100px;
+  padding: 12px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 600;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.day:hover {
+  background: #e8f4ff;
+  border-color: #2563eb;
+}
+
+.highlight {
+  background: #2563eb;
+  color: white;
+  border: none;
+}
+
+.event-title {
+  font-size: 16px;
+  margin-top: 6px;
+  padding: 4px 6px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.9);
+  color: #2563eb;
+}
